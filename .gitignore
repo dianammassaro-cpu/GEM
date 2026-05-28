@@ -1,0 +1,14 @@
+# Local Claude Code / preview server config
+.claude/
+CLAUDE.md
+
+# Local scratch / capture files
+_capture-*.html
+_partials.md
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
+.vscode/
+.idea/
