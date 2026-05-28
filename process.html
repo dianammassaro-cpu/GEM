@@ -5,18 +5,20 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Our Process | Global Energy Mentors</title>
   <meta name="description" content="From screening through final pitch deck. The GEM mentoring process, step by step.">
+  <link rel="icon" type="image/png" sizes="any" href="images/gem-mark.png">
+  <link rel="apple-touch-icon" href="images/gem-mark.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&display=swap">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
 
 <header class="site-header">
   <div class="container nav">
-    <a class="brand" href="index.html">
-      <span class="brand-mark">G</span>
-      <span class="brand-name">Global Energy Mentors<span class="brand-sub">Improving the odds for energy startups</span></span>
+    <a class="brand" href="index.html" aria-label="Global Energy Mentors home">
+      <img class="brand-mark-img" src="images/gem-mark.png" alt="">
+      <span class="brand-text">Global Energy Mentors<small>Improving the odds for energy startups</small></span>
     </a>
     <button class="nav-toggle" aria-label="Open menu" onclick="document.getElementById('nav-links').classList.toggle('open')"><span></span></button>
     <ul class="nav-links" id="nav-links">
@@ -33,6 +35,7 @@
 
 <section class="page-header">
   <div class="container">
+    <span class="eyebrow eyebrow-dark">How it works</span>
     <h1>Our process.</h1>
     <p>A structured path from first review to a credible pitch deck, with specific success milestones along the way.</p>
   </div>
@@ -40,10 +43,13 @@
 
 <section class="section">
   <div class="container">
-    <h2 style="max-width:760px;margin-bottom:12px;">How we screen applicants</h2>
-    <p style="max-width:760px;margin-bottom:32px;">Every application starts with a review against the GEM energy matrix of mentor capabilities. Those that fit are invited to present to our Screening Committee, which assesses six dimensions:</p>
+    <div style="max-width:760px;">
+      <span class="eyebrow eyebrow-soft">Screening</span>
+      <h2 class="mt-2" style="margin-bottom:14px;">How we screen applicants.</h2>
+      <p>Every application starts with a review against the GEM energy matrix of mentor capabilities. Those that fit are invited to present to our Screening Committee, which assesses six dimensions:</p>
+    </div>
 
-    <div class="pill-grid">
+    <div class="pill-grid" style="margin-top:32px;">
       <div class="pill"><strong>Technical</strong><span>Is the underlying technology sound and feasible?</span></div>
       <div class="pill"><strong>Commercial</strong><span>Is there a real, validated value proposition?</span></div>
       <div class="pill"><strong>Strategic</strong><span>Is the market positioning credible?</span></div>
@@ -52,14 +58,19 @@
       <div class="pill"><strong>Motivational</strong><span>Is the founder coachable?</span></div>
     </div>
 
-    <p style="margin-top:32px;max-width:760px;">Shortly after the presentation, accepted or not, every applicant receives detailed written feedback on what we saw and where we'd push back.</p>
+    <div class="callout" style="margin-top:36px;max-width:760px;">
+      <strong>Detailed feedback either way.</strong> Shortly after the presentation, accepted or not, every applicant receives written feedback on what we saw and where we'd push back.
+    </div>
   </div>
 </section>
 
 <section class="section section-muted">
   <div class="container">
-    <h2 style="max-width:760px;">The engagement, end to end</h2>
-    <p style="max-width:760px;margin-bottom:40px;">Accepted startups are assigned at least two mentors who stay with them through the entire process. SMEs are pulled in as the work demands.</p>
+    <div style="max-width:760px;">
+      <span class="eyebrow eyebrow-soft">The engagement</span>
+      <h2 class="mt-2" style="margin-bottom:14px;">End to end.</h2>
+      <p style="margin-bottom:40px;">Accepted startups are assigned at least two mentors who stay with them through the entire process. SMEs are pulled in as the work demands.</p>
+    </div>
 
     <div class="steps">
       <div class="step">
@@ -96,8 +107,11 @@
 
 <section class="section">
   <div class="container">
-    <h2 style="max-width:760px;">What we work on together</h2>
-    <p style="max-width:760px;margin-bottom:32px;">Mentoring covers the full slate of business planning and development a founder needs to be investor-ready.</p>
+    <div style="max-width:760px;">
+      <span class="eyebrow eyebrow-soft">The work</span>
+      <h2 class="mt-2" style="margin-bottom:14px;">What we work on together.</h2>
+      <p style="margin-bottom:32px;">Mentoring covers the full slate of business planning and development a founder needs to be investor-ready.</p>
+    </div>
 
     <div class="grid grid-2">
       <ul class="checklist">
@@ -125,7 +139,9 @@
     <div class="cta-band">
       <h2>Think you're a fit?</h2>
       <p>Start with a short message about your company and how it benefits the energy industry. If you fit, a mentor will reach out to schedule a screening presentation.</p>
-      <a class="btn btn-primary btn-lg btn-arrow" href="apply.html">Apply to GEM</a>
+      <div class="cta-actions">
+        <a class="btn btn-primary btn-lg btn-arrow" href="apply.html">Apply to GEM</a>
+      </div>
     </div>
   </div>
 </section>
@@ -134,8 +150,8 @@
   <div class="container">
     <div class="footer-grid">
       <div class="footer-col">
-        <a class="brand" href="index.html"><span class="brand-mark">G</span><span class="brand-name">Global Energy Mentors</span></a>
-        <p style="margin-top:14px;color:var(--text-soft);font-size:.92rem;max-width:300px;">A volunteer-led non-profit preparing early-stage energy startups for Angel and seed-round funding.</p>
+        <img class="footer-brand-logo" src="images/gem-logo.png" alt="Global Energy Mentors">
+        <p class="footer-tagline">A volunteer-led non-profit preparing early-stage energy startups for Angel and seed-round funding.</p>
       </div>
       <div class="footer-col">
         <h5>Program</h5>
@@ -157,9 +173,9 @@
       <div class="footer-col">
         <h5>Contact</h5>
         <ul>
-          <li style="color:var(--text-muted);font-size:.92rem;">University of St. Thomas</li>
-          <li style="color:var(--text-muted);font-size:.92rem;">Physics &amp; Engineering Dept.</li>
-          <li style="color:var(--text-muted);font-size:.92rem;">Houston, TX 77006</li>
+          <li class="muted" style="font-size:.92rem;">University of St. Thomas</li>
+          <li class="muted" style="font-size:.92rem;">Physics &amp; Engineering Dept.</li>
+          <li class="muted" style="font-size:.92rem;">Houston, TX 77006</li>
           <li style="margin-top:8px;"><a href="https://www.linkedin.com/company/global-energy-mentors-gem/about/" target="_blank" rel="noopener">LinkedIn ↗</a></li>
         </ul>
       </div>

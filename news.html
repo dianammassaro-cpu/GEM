@@ -5,18 +5,20 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>News | Global Energy Mentors</title>
   <meta name="description" content="The latest news from Global Energy Mentors. Client stories, articles, and updates on our activities.">
+  <link rel="icon" type="image/png" sizes="any" href="images/gem-mark.png">
+  <link rel="apple-touch-icon" href="images/gem-mark.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&display=swap">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
 
 <header class="site-header">
   <div class="container nav">
-    <a class="brand" href="index.html">
-      <span class="brand-mark">G</span>
-      <span class="brand-name">Global Energy Mentors<span class="brand-sub">Improving the odds for energy startups</span></span>
+    <a class="brand" href="index.html" aria-label="Global Energy Mentors home">
+      <img class="brand-mark-img" src="images/gem-mark.png" alt="">
+      <span class="brand-text">Global Energy Mentors<small>Improving the odds for energy startups</small></span>
     </a>
     <button class="nav-toggle" aria-label="Open menu" onclick="document.getElementById('nav-links').classList.toggle('open')"><span></span></button>
     <ul class="nav-links" id="nav-links">
@@ -33,8 +35,9 @@
 
 <section class="page-header">
   <div class="container">
-    <h1>News &amp; insights.</h1>
-    <p>The latest from GEM: client successes, articles from our mentors, and updates on our activities.</p>
+    <span class="eyebrow eyebrow-dark">News &amp; insights</span>
+    <h1>The latest from GEM.</h1>
+    <p>Client successes, articles from our mentors, and updates on our activities.</p>
   </div>
 </section>
 
@@ -50,7 +53,7 @@
       </a>
 
       <a class="news-card" href="news-lightbulb.html">
-        <div class="news-eyebrow">Article · Mentor essay</div>
+        <div class="news-eyebrow">Mentor essay</div>
         <h3>The Lightbulb Goes Off: We Can Change the World!</h3>
         <p>Scott Shemwell, D.B.A. on what to do once the Big Idea hits, how to test whether anybody cares, and the first of a thousand steps.</p>
         <span class="read-more">Read the article →</span>
@@ -79,7 +82,9 @@
     <div class="cta-band">
       <h2>Stay close to the work.</h2>
       <p>Want to follow GEM activities and attend periodic client presentations? Drop us a line on the mentor/SME form. Same channel works.</p>
-      <a class="btn btn-primary btn-lg btn-arrow" href="mentor.html">Stay in the loop</a>
+      <div class="cta-actions">
+        <a class="btn btn-primary btn-lg btn-arrow" href="mentor.html">Stay in the loop</a>
+      </div>
     </div>
   </div>
 </section>
@@ -88,8 +93,8 @@
   <div class="container">
     <div class="footer-grid">
       <div class="footer-col">
-        <a class="brand" href="index.html"><span class="brand-mark">G</span><span class="brand-name">Global Energy Mentors</span></a>
-        <p style="margin-top:14px;color:var(--text-soft);font-size:.92rem;max-width:300px;">A volunteer-led non-profit preparing early-stage energy startups for Angel and seed-round funding.</p>
+        <img class="footer-brand-logo" src="images/gem-logo.png" alt="Global Energy Mentors">
+        <p class="footer-tagline">A volunteer-led non-profit preparing early-stage energy startups for Angel and seed-round funding.</p>
       </div>
       <div class="footer-col">
         <h5>Program</h5>
@@ -111,9 +116,9 @@
       <div class="footer-col">
         <h5>Contact</h5>
         <ul>
-          <li style="color:var(--text-muted);font-size:.92rem;">University of St. Thomas</li>
-          <li style="color:var(--text-muted);font-size:.92rem;">Physics &amp; Engineering Dept.</li>
-          <li style="color:var(--text-muted);font-size:.92rem;">Houston, TX 77006</li>
+          <li class="muted" style="font-size:.92rem;">University of St. Thomas</li>
+          <li class="muted" style="font-size:.92rem;">Physics &amp; Engineering Dept.</li>
+          <li class="muted" style="font-size:.92rem;">Houston, TX 77006</li>
           <li style="margin-top:8px;"><a href="https://www.linkedin.com/company/global-energy-mentors-gem/about/" target="_blank" rel="noopener">LinkedIn ↗</a></li>
         </ul>
       </div>

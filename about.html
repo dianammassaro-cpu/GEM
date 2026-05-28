@@ -5,18 +5,20 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>About | Global Energy Mentors</title>
   <meta name="description" content="GEM grew out of the Houston Technology Center in 2017. We've been mentoring energy startups since October 2018.">
+  <link rel="icon" type="image/png" sizes="any" href="images/gem-mark.png">
+  <link rel="apple-touch-icon" href="images/gem-mark.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&display=swap">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
 
 <header class="site-header">
   <div class="container nav">
-    <a class="brand" href="index.html">
-      <span class="brand-mark">G</span>
-      <span class="brand-name">Global Energy Mentors<span class="brand-sub">Improving the odds for energy startups</span></span>
+    <a class="brand" href="index.html" aria-label="Global Energy Mentors home">
+      <img class="brand-mark-img" src="images/gem-mark.png" alt="">
+      <span class="brand-text">Global Energy Mentors<small>Improving the odds for energy startups</small></span>
     </a>
     <button class="nav-toggle" aria-label="Open menu" onclick="document.getElementById('nav-links').classList.toggle('open')"><span></span></button>
     <ul class="nav-links" id="nav-links">
@@ -33,6 +35,7 @@
 
 <section class="page-header">
   <div class="container">
+    <span class="eyebrow eyebrow-dark">Our story</span>
     <h1>About GEM.</h1>
     <p>A short history of how Global Energy Mentors came together, and where we are today.</p>
   </div>
@@ -42,42 +45,43 @@
   <div class="container">
     <div class="split">
       <div class="split-info">
-        <h2>From the Houston Technology Center to GEM.</h2>
+        <span class="eyebrow eyebrow-soft">History</span>
+        <h2 class="mt-2">From the Houston Technology Center to GEM.</h2>
         <p>The Houston Technology Center closed at the end of 2017 after the formation of Houston Exponential. Several former HTC mentors saw a continuing need for mentoring energy-related start-ups, and formed Global Energy Mentors to carry that work forward.</p>
         <p>Over the months that followed, GEM differentiated itself with a more structured methodology built around specific success milestones, and with virtual mentoring on Microsoft Teams that opened the program to founders anywhere in the world.</p>
         <p>GEM accepted its first mentoring client in October 2018. We're hosted by the Physics and Engineering Department at the <a href="https://www.stthom.edu/" target="_blank" rel="noopener">University of St. Thomas</a> in Houston, and grateful for their ongoing support.</p>
       </div>
 
       <div>
-        <div class="card" style="padding:32px;">
+        <div class="card" style="padding:36px;">
           <h4 style="margin-bottom:24px;">Timeline</h4>
 
-          <div class="step" style="padding:16px 0;">
-            <div class="step-num" style="background:var(--accent);">·</div>
+          <div class="step" style="padding:18px 0;border:0;background:transparent;grid-template-columns:48px 1fr;">
+            <div class="step-num" style="background:var(--navy);font-size:.85rem;width:38px;height:38px;">2017</div>
             <div>
-              <h3 style="font-size:1.05rem;">End of 2017</h3>
-              <p style="font-size:.93rem;">Houston Technology Center closes. Former mentors regroup.</p>
+              <h3 style="font-size:1rem;">End of 2017</h3>
+              <p style="font-size:.92rem;">Houston Technology Center closes. Former mentors regroup.</p>
             </div>
           </div>
-          <div class="step" style="padding:16px 0;">
-            <div class="step-num" style="background:var(--accent);">·</div>
+          <div class="step" style="padding:18px 0;border:0;background:transparent;grid-template-columns:48px 1fr;">
+            <div class="step-num" style="background:var(--ocean);font-size:.85rem;width:38px;height:38px;">2018</div>
             <div>
-              <h3 style="font-size:1.05rem;">Early 2018</h3>
-              <p style="font-size:.93rem;">GEM forms. Structured methodology and virtual-mentoring model take shape.</p>
+              <h3 style="font-size:1rem;">Early 2018</h3>
+              <p style="font-size:.92rem;">GEM forms. Structured methodology and virtual-mentoring model take shape.</p>
             </div>
           </div>
-          <div class="step" style="padding:16px 0;">
-            <div class="step-num" style="background:var(--accent);">·</div>
+          <div class="step" style="padding:18px 0;border:0;background:transparent;grid-template-columns:48px 1fr;">
+            <div class="step-num" style="background:var(--cerulean);font-size:.85rem;width:38px;height:38px;">Oct</div>
             <div>
-              <h3 style="font-size:1.05rem;">October 2018</h3>
-              <p style="font-size:.93rem;">First mentoring client accepted into the program.</p>
+              <h3 style="font-size:1rem;">October 2018</h3>
+              <p style="font-size:.92rem;">First mentoring client accepted into the program.</p>
             </div>
           </div>
-          <div class="step" style="padding:16px 0;border-bottom:0;">
-            <div class="step-num" style="background:var(--accent);">·</div>
+          <div class="step" style="padding:18px 0;border:0;background:transparent;grid-template-columns:48px 1fr;">
+            <div class="step-num" style="background:var(--kinetic);font-size:.78rem;width:38px;height:38px;">Now</div>
             <div>
-              <h3 style="font-size:1.05rem;">Today</h3>
-              <p style="font-size:.93rem;">50+ mentors, broader SME pool, virtual-first delivery, hosted by the University of St. Thomas.</p>
+              <h3 style="font-size:1rem;">Today</h3>
+              <p style="font-size:.92rem;">50+ mentors, broader SME pool, virtual-first delivery, hosted by the University of St. Thomas.</p>
             </div>
           </div>
         </div>
@@ -90,17 +94,19 @@
   <div class="container">
     <div class="split">
       <div class="split-info">
-        <h2>What makes GEM different.</h2>
+        <span class="eyebrow eyebrow-soft">Difference</span>
+        <h2 class="mt-2">What makes GEM different.</h2>
         <p>Two things, mainly.</p>
-        <h4 style="margin-top:24px;">A more structured methodology.</h4>
+        <h4 style="margin-top:24px;color:var(--navy);">A more structured methodology.</h4>
         <p>Specific success milestones, not just open-ended advice, that map to what investors actually want to see. Increases each client's chances of long-term success, not just a polished deck.</p>
-        <h4 style="margin-top:24px;">Virtual mentoring, built in.</h4>
+        <h4 style="margin-top:24px;color:var(--navy);">Virtual mentoring, built in.</h4>
         <p>Face-to-face is great. But our program is built on Microsoft Teams, which means a credible mentoring relationship doesn't require being in Houston. All a founder needs is a stable internet connection and an email address.</p>
       </div>
 
       <div class="split-meta">
-        <h4>Leadership team</h4>
-        <p style="color:var(--text-muted);font-size:.95rem;">The Leadership Team is GEM's governing body. One or more of these mentors leads each client engagement and recruits additional mentors who add value to the client's team.</p>
+        <span class="eyebrow eyebrow-soft">Leadership</span>
+        <h4 class="mt-2">Leadership team</h4>
+        <p class="muted" style="font-size:.95rem;">The Leadership Team is GEM's governing body. One or more of these mentors leads each client engagement and recruits additional mentors who add value to the client's team.</p>
         <a class="btn btn-outline btn-arrow" href="https://drive.google.com/file/d/1wJ0DHYp5hhBJ86ye-zAD6WQjYBiYG_IO/view?usp=sharing" target="_blank" rel="noopener" style="margin-top:8px;">Leadership team bios (PDF)</a>
       </div>
     </div>
@@ -112,9 +118,9 @@
     <div class="cta-band">
       <h2>Want to learn more?</h2>
       <p>The fastest way to start a conversation is the mentor/SME request form. It works for founders, mentors, and anyone curious about the program.</p>
-      <div style="display:flex;gap:12px;justify-content:center;flex-wrap:wrap;">
+      <div class="cta-actions">
         <a class="btn btn-primary btn-lg btn-arrow" href="mentor.html">Contact us</a>
-        <a class="btn btn-outline btn-lg" href="bios.html">See the mentor team</a>
+        <a class="btn btn-outline-light btn-lg" href="bios.html">See the mentor team</a>
       </div>
     </div>
   </div>
@@ -124,8 +130,8 @@
   <div class="container">
     <div class="footer-grid">
       <div class="footer-col">
-        <a class="brand" href="index.html"><span class="brand-mark">G</span><span class="brand-name">Global Energy Mentors</span></a>
-        <p style="margin-top:14px;color:var(--text-soft);font-size:.92rem;max-width:300px;">A volunteer-led non-profit preparing early-stage energy startups for Angel and seed-round funding.</p>
+        <img class="footer-brand-logo" src="images/gem-logo.png" alt="Global Energy Mentors">
+        <p class="footer-tagline">A volunteer-led non-profit preparing early-stage energy startups for Angel and seed-round funding.</p>
       </div>
       <div class="footer-col">
         <h5>Program</h5>
@@ -147,9 +153,9 @@
       <div class="footer-col">
         <h5>Contact</h5>
         <ul>
-          <li style="color:var(--text-muted);font-size:.92rem;">University of St. Thomas</li>
-          <li style="color:var(--text-muted);font-size:.92rem;">Physics &amp; Engineering Dept.</li>
-          <li style="color:var(--text-muted);font-size:.92rem;">Houston, TX 77006</li>
+          <li class="muted" style="font-size:.92rem;">University of St. Thomas</li>
+          <li class="muted" style="font-size:.92rem;">Physics &amp; Engineering Dept.</li>
+          <li class="muted" style="font-size:.92rem;">Houston, TX 77006</li>
           <li style="margin-top:8px;"><a href="https://www.linkedin.com/company/global-energy-mentors-gem/about/" target="_blank" rel="noopener">LinkedIn ↗</a></li>
         </ul>
       </div>

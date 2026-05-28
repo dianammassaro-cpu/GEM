@@ -5,18 +5,20 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Mentor Team | Global Energy Mentors</title>
   <meta name="description" content="A look at the GEM mentor team. Volunteer industry veterans across every corner of the energy sector.">
+  <link rel="icon" type="image/png" sizes="any" href="images/gem-mark.png">
+  <link rel="apple-touch-icon" href="images/gem-mark.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&display=swap">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
 
 <header class="site-header">
   <div class="container nav">
-    <a class="brand" href="index.html">
-      <span class="brand-mark">G</span>
-      <span class="brand-name">Global Energy Mentors<span class="brand-sub">Improving the odds for energy startups</span></span>
+    <a class="brand" href="index.html" aria-label="Global Energy Mentors home">
+      <img class="brand-mark-img" src="images/gem-mark.png" alt="">
+      <span class="brand-text">Global Energy Mentors<small>Improving the odds for energy startups</small></span>
     </a>
     <button class="nav-toggle" aria-label="Open menu" onclick="document.getElementById('nav-links').classList.toggle('open')"><span></span></button>
     <ul class="nav-links" id="nav-links">
@@ -33,6 +35,7 @@
 
 <section class="page-header">
   <div class="container">
+    <span class="eyebrow eyebrow-dark">Leadership team</span>
     <h1>The mentor team.</h1>
     <p>GEM is led by a small Leadership Team that recruits the right combination of mentors and SMEs for each client engagement.</p>
   </div>
@@ -40,9 +43,10 @@
 
 <section class="section">
   <div class="container">
-    <div style="display:flex;justify-content:space-between;align-items:flex-end;flex-wrap:wrap;gap:16px;margin-bottom:32px;">
-      <div>
-        <h2 style="margin-bottom:8px;">Leadership Team</h2>
+    <div style="display:flex;justify-content:space-between;align-items:flex-end;flex-wrap:wrap;gap:20px;margin-bottom:36px;">
+      <div style="max-width:680px;">
+        <span class="eyebrow eyebrow-soft">Governance</span>
+        <h2 class="mt-2" style="margin-bottom:10px;">Leadership Team</h2>
         <p style="margin-bottom:0;">The Leadership Team is GEM's governing body. One or more of these mentors provides leadership for each client engagement.</p>
       </div>
       <a class="btn btn-outline btn-arrow" href="https://drive.google.com/file/d/1wJ0DHYp5hhBJ86ye-zAD6WQjYBiYG_IO/view?usp=sharing" target="_blank" rel="noopener">Full bios (PDF)</a>
@@ -52,47 +56,47 @@
       <div class="bio-card">
         <div class="bio-avatar">SS</div>
         <h4>Scott Shemwell, D.B.A.</h4>
-        <div class="role">Mentor · Managing Director, The Rapid Response Institute</div>
+        <div class="role">Managing Director, The Rapid Response Institute</div>
         <p>30+ years in the energy sector. Former Halliburton leadership, ex-Oracle Energy Practice VP. Authored 1,000+ articles and six books on energy and operational excellence.</p>
       </div>
 
       <div class="bio-card">
         <div class="bio-avatar">··</div>
         <h4>Leadership Team Member</h4>
-        <div class="role">Mentor · Upstream operations</div>
+        <div class="role">Upstream operations</div>
         <p>Placeholder bio. Pull from the existing leadership-team PDF and add headshot here once approved.</p>
       </div>
 
       <div class="bio-card">
         <div class="bio-avatar">··</div>
         <h4>Leadership Team Member</h4>
-        <div class="role">Mentor · Energy finance</div>
+        <div class="role">Energy finance</div>
         <p>Placeholder bio. Pull from the existing leadership-team PDF and add headshot here once approved.</p>
       </div>
 
       <div class="bio-card">
         <div class="bio-avatar">··</div>
         <h4>Leadership Team Member</h4>
-        <div class="role">Mentor · Power &amp; renewables</div>
+        <div class="role">Power &amp; renewables</div>
         <p>Placeholder bio. Pull from the existing leadership-team PDF and add headshot here once approved.</p>
       </div>
 
       <div class="bio-card">
         <div class="bio-avatar">··</div>
         <h4>Leadership Team Member</h4>
-        <div class="role">Mentor · Software &amp; data</div>
+        <div class="role">Software &amp; data</div>
         <p>Placeholder bio. Pull from the existing leadership-team PDF and add headshot here once approved.</p>
       </div>
 
       <div class="bio-card">
         <div class="bio-avatar">··</div>
         <h4>Leadership Team Member</h4>
-        <div class="role">Mentor · Strategy &amp; M&amp;A</div>
+        <div class="role">Strategy &amp; M&amp;A</div>
         <p>Placeholder bio. Pull from the existing leadership-team PDF and add headshot here once approved.</p>
       </div>
     </div>
 
-    <p style="text-align:center;color:var(--text-soft);margin-top:32px;font-size:.95rem;">Plus 40+ additional mentors and a broader pool of subject matter experts.</p>
+    <p class="text-center muted mt-6" style="font-size:.95rem;">Plus 40+ additional mentors and a broader pool of subject matter experts.</p>
   </div>
 </section>
 
@@ -101,7 +105,9 @@
     <div class="cta-band">
       <h2>Join the team.</h2>
       <p>We're always recruiting mentors and SMEs with real energy-industry experience.</p>
-      <a class="btn btn-primary btn-lg btn-arrow" href="mentor.html">Request to mentor</a>
+      <div class="cta-actions">
+        <a class="btn btn-primary btn-lg btn-arrow" href="mentor.html">Request to mentor</a>
+      </div>
     </div>
   </div>
 </section>
@@ -110,8 +116,8 @@
   <div class="container">
     <div class="footer-grid">
       <div class="footer-col">
-        <a class="brand" href="index.html"><span class="brand-mark">G</span><span class="brand-name">Global Energy Mentors</span></a>
-        <p style="margin-top:14px;color:var(--text-soft);font-size:.92rem;max-width:300px;">A volunteer-led non-profit preparing early-stage energy startups for Angel and seed-round funding.</p>
+        <img class="footer-brand-logo" src="images/gem-logo.png" alt="Global Energy Mentors">
+        <p class="footer-tagline">A volunteer-led non-profit preparing early-stage energy startups for Angel and seed-round funding.</p>
       </div>
       <div class="footer-col">
         <h5>Program</h5>
@@ -133,9 +139,9 @@
       <div class="footer-col">
         <h5>Contact</h5>
         <ul>
-          <li style="color:var(--text-muted);font-size:.92rem;">University of St. Thomas</li>
-          <li style="color:var(--text-muted);font-size:.92rem;">Physics &amp; Engineering Dept.</li>
-          <li style="color:var(--text-muted);font-size:.92rem;">Houston, TX 77006</li>
+          <li class="muted" style="font-size:.92rem;">University of St. Thomas</li>
+          <li class="muted" style="font-size:.92rem;">Physics &amp; Engineering Dept.</li>
+          <li class="muted" style="font-size:.92rem;">Houston, TX 77006</li>
           <li style="margin-top:8px;"><a href="https://www.linkedin.com/company/global-energy-mentors-gem/about/" target="_blank" rel="noopener">LinkedIn ↗</a></li>
         </ul>
       </div>

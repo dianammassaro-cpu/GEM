@@ -5,18 +5,20 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Apply | Global Energy Mentors</title>
   <meta name="description" content="Apply for the GEM mentoring program. Free for early-stage energy startups.">
+  <link rel="icon" type="image/png" sizes="any" href="images/gem-mark.png">
+  <link rel="apple-touch-icon" href="images/gem-mark.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&display=swap">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
 
 <header class="site-header">
   <div class="container nav">
-    <a class="brand" href="index.html">
-      <span class="brand-mark">G</span>
-      <span class="brand-name">Global Energy Mentors<span class="brand-sub">Improving the odds for energy startups</span></span>
+    <a class="brand" href="index.html" aria-label="Global Energy Mentors home">
+      <img class="brand-mark-img" src="images/gem-mark.png" alt="">
+      <span class="brand-text">Global Energy Mentors<small>Improving the odds for energy startups</small></span>
     </a>
     <button class="nav-toggle" aria-label="Open menu" onclick="document.getElementById('nav-links').classList.toggle('open')"><span></span></button>
     <ul class="nav-links" id="nav-links">
@@ -33,6 +35,7 @@
 
 <section class="page-header">
   <div class="container">
+    <span class="eyebrow eyebrow-dark">Founders</span>
     <h1>Apply to GEM.</h1>
     <p>Tell us how your company will benefit the energy industry. If you're a fit, a mentor will reach out for a one-page summary and to schedule your screening presentation.</p>
   </div>
@@ -42,10 +45,11 @@
   <div class="container">
     <div class="split">
       <div class="split-info">
-        <h2>Before you write your message</h2>
+        <span class="eyebrow eyebrow-soft">Before you write</span>
+        <h2 class="mt-2">Keep it tight.</h2>
         <p>Keep your response to <strong>two or three paragraphs</strong>, focused on your company's current strategy. Don't try to cover everything. The screening conversation is where the deep dive happens.</p>
 
-        <h4 style="margin-top:32px;">A few tips</h4>
+        <h4 style="margin-top:32px;color:var(--navy);">A few tips</h4>
         <ul class="checklist" style="margin-top:12px;">
           <li>Lead with the value proposition for your customer.</li>
           <li>Mention the energy segment you're targeting.</li>
@@ -54,9 +58,8 @@
           <li>Tell us how you heard about GEM.</li>
         </ul>
 
-        <div class="split-meta" style="margin-top:32px;">
-          <h4>Quick tip</h4>
-          <p style="margin-bottom:0;color:var(--text-muted);font-size:.95rem;">Draft longer messages in a separate text editor and paste them in. The form clears immediately after sending. Better safe than sorry.</p>
+        <div class="callout" style="margin-top:32px;">
+          <strong>Quick tip.</strong> Draft longer messages in a separate text editor and paste them in. The form clears immediately after sending. Better safe than sorry.
         </div>
       </div>
 
@@ -119,8 +122,8 @@
   <div class="container">
     <div class="footer-grid">
       <div class="footer-col">
-        <a class="brand" href="index.html"><span class="brand-mark">G</span><span class="brand-name">Global Energy Mentors</span></a>
-        <p style="margin-top:14px;color:var(--text-soft);font-size:.92rem;max-width:300px;">A volunteer-led non-profit preparing early-stage energy startups for Angel and seed-round funding.</p>
+        <img class="footer-brand-logo" src="images/gem-logo.png" alt="Global Energy Mentors">
+        <p class="footer-tagline">A volunteer-led non-profit preparing early-stage energy startups for Angel and seed-round funding.</p>
       </div>
       <div class="footer-col">
         <h5>Program</h5>
@@ -142,9 +145,9 @@
       <div class="footer-col">
         <h5>Contact</h5>
         <ul>
-          <li style="color:var(--text-muted);font-size:.92rem;">University of St. Thomas</li>
-          <li style="color:var(--text-muted);font-size:.92rem;">Physics &amp; Engineering Dept.</li>
-          <li style="color:var(--text-muted);font-size:.92rem;">Houston, TX 77006</li>
+          <li class="muted" style="font-size:.92rem;">University of St. Thomas</li>
+          <li class="muted" style="font-size:.92rem;">Physics &amp; Engineering Dept.</li>
+          <li class="muted" style="font-size:.92rem;">Houston, TX 77006</li>
           <li style="margin-top:8px;"><a href="https://www.linkedin.com/company/global-energy-mentors-gem/about/" target="_blank" rel="noopener">LinkedIn ↗</a></li>
         </ul>
       </div>

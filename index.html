@@ -5,18 +5,20 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Global Energy Mentors | Improving the odds for energy startups</title>
   <meta name="description" content="GEM is a volunteer-led non-profit that mentors early-stage energy startups at no cost, preparing them to successfully pitch Angel and seed-round investors.">
+  <link rel="icon" type="image/png" sizes="any" href="images/gem-mark.png">
+  <link rel="apple-touch-icon" href="images/gem-mark.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&display=swap">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
 
 <header class="site-header">
   <div class="container nav">
-    <a class="brand" href="index.html">
-      <span class="brand-mark">G</span>
-      <span class="brand-name">Global Energy Mentors<span class="brand-sub">Improving the odds for energy startups</span></span>
+    <a class="brand" href="index.html" aria-label="Global Energy Mentors home">
+      <img class="brand-mark-img" src="images/gem-mark.png" alt="">
+      <span class="brand-text">Global Energy Mentors<small>Improving the odds for energy startups</small></span>
     </a>
     <button class="nav-toggle" aria-label="Open menu" onclick="document.getElementById('nav-links').classList.toggle('open')"><span></span></button>
     <ul class="nav-links" id="nav-links">
@@ -33,64 +35,48 @@
 
 <section class="hero">
   <div class="container">
-    <span class="hero-eyebrow">Volunteer-led · Houston, TX</span>
-    <h1>Improving the odds for energy startups.</h1>
+    <span class="eyebrow eyebrow-dark">Volunteer-led · Houston, TX</span>
+    <h1>Improving the odds for <span class="accent">energy startups.</span></h1>
     <p class="lead">GEM is a volunteer organization that mentors early-stage energy-related start-ups at no cost, preparing founders to successfully pitch Angel and seed-round investors.</p>
     <div class="hero-actions">
       <a class="btn btn-primary btn-lg btn-arrow" href="apply.html">Apply as a startup</a>
-      <a class="btn btn-outline btn-lg" href="process.html">See our process</a>
+      <a class="btn btn-outline-light btn-lg" href="process.html">See our process</a>
+    </div>
+    <div class="hero-meta">
+      <div><strong>50+</strong>Volunteer mentors</div>
+      <div><strong>$0</strong>Cost to startups</div>
+      <div><strong>2018</strong>First client engaged</div>
+      <div><strong>Global</strong>Virtual mentoring</div>
     </div>
   </div>
 </section>
 
 <section class="section">
   <div class="container">
-    <div class="stats">
-      <div>
-        <div class="stat-number">50+</div>
-        <div class="stat-label">Volunteer mentors &amp; SMEs</div>
-      </div>
-      <div>
-        <div class="stat-number">$0</div>
-        <div class="stat-label">Cost to startups, ever</div>
-      </div>
-      <div>
-        <div class="stat-number">2018</div>
-        <div class="stat-label">First client engaged</div>
-      </div>
-      <div>
-        <div class="stat-number">Global</div>
-        <div class="stat-label">Virtual mentoring worldwide</div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section class="section section-muted">
-  <div class="container">
     <div class="split">
       <div class="split-info">
-        <h2>Built for the energy founder.</h2>
+        <span class="eyebrow eyebrow-soft">What we do</span>
+        <h2 class="mt-2">Built for the energy founder.</h2>
         <p>Our mentors come from across the energy industry: upstream, midstream, downstream, power, renewables, software, services. We focus on what early-stage founders actually need: clarity on the value proposition, a credible business model, and a pitch deck that holds up in front of investors.</p>
-        <a class="btn btn-ghost btn-arrow" href="who-we-are.html">Who we are</a>
+        <a class="btn btn-ghost btn-arrow" href="who-we-are.html">Meet the team</a>
       </div>
       <div class="grid grid-2">
-        <div class="card card-hover">
-          <div class="card-icon">1</div>
+        <div class="card card-accent card-accent-navy card-hover">
+          <div class="card-icon card-icon-navy">1</div>
           <h3>Two mentors per client</h3>
           <p>Every accepted startup gets a dedicated team of at least two mentors, plus SMEs pulled in as needed.</p>
         </div>
-        <div class="card card-hover">
-          <div class="card-icon">2</div>
+        <div class="card card-accent card-accent-cerulean card-hover">
+          <div class="card-icon card-icon-cerulean">2</div>
           <h3>Structured methodology</h3>
           <p>Defined milestones for technical, commercial, financial and governance readiness.</p>
         </div>
-        <div class="card card-hover">
-          <div class="card-icon">3</div>
+        <div class="card card-accent card-accent-teal card-hover">
+          <div class="card-icon card-icon-teal">3</div>
           <h3>Investor-ready outcome</h3>
           <p>You leave with a credible pitch deck for Angel or seed-round funding.</p>
         </div>
-        <div class="card card-hover">
+        <div class="card card-accent card-hover">
           <div class="card-icon">4</div>
           <h3>Virtual or in-person</h3>
           <p>Run on Microsoft Teams. Founders anywhere in the world can participate.</p>
@@ -100,11 +86,42 @@
   </div>
 </section>
 
+<section class="section section-dark">
+  <div class="container">
+    <div style="text-align:center;max-width:760px;margin:0 auto 56px;">
+      <span class="eyebrow eyebrow-dark">By the numbers</span>
+      <h2 class="mt-2" style="margin-bottom:14px;">A volunteer engine, by the numbers.</h2>
+      <p class="lead">No staff, no overhead — just decades of energy-industry experience volunteered to founders who need it.</p>
+    </div>
+    <div class="grid grid-4">
+      <div style="text-align:center;">
+        <div style="font-size:3rem;font-weight:700;color:#fff;letter-spacing:-0.03em;line-height:1;">50+</div>
+        <div style="margin-top:10px;color:rgba(255,255,255,0.7);font-size:.95rem;">Volunteer mentors</div>
+      </div>
+      <div style="text-align:center;">
+        <div style="font-size:3rem;font-weight:700;color:#fff;letter-spacing:-0.03em;line-height:1;">100+</div>
+        <div style="margin-top:10px;color:rgba(255,255,255,0.7);font-size:.95rem;">Subject matter experts</div>
+      </div>
+      <div style="text-align:center;">
+        <div style="font-size:3rem;font-weight:700;color:#fff;letter-spacing:-0.03em;line-height:1;">12</div>
+        <div style="margin-top:10px;color:rgba(255,255,255,0.7);font-size:.95rem;">Energy sub-sectors</div>
+      </div>
+      <div style="text-align:center;">
+        <div style="font-size:3rem;font-weight:700;color:#fff;letter-spacing:-0.03em;line-height:1;">30+ yrs</div>
+        <div style="margin-top:10px;color:rgba(255,255,255,0.7);font-size:.95rem;">Avg. mentor experience</div>
+      </div>
+    </div>
+  </div>
+</section>
+
 <section class="section">
   <div class="container">
-    <h2 style="text-align:center;max-width:680px;margin:0 auto 12px;">Who we can help</h2>
-    <p style="text-align:center;max-width:680px;margin:0 auto 40px;">To be considered, your technology (process, equipment, or software) must serve one or more of the energy segments below.</p>
-    <div class="tags" style="justify-content:center;max-width:760px;margin:0 auto;">
+    <div style="text-align:center;max-width:760px;margin:0 auto 40px;">
+      <span class="eyebrow eyebrow-soft">Who we serve</span>
+      <h2 class="mt-2" style="margin-bottom:14px;">Who we can help.</h2>
+      <p>To be considered, your technology (process, equipment, or software) must serve one or more of the energy segments below.</p>
+    </div>
+    <div class="tags" style="justify-content:center;max-width:880px;margin:0 auto;">
       <span class="tag">Oil &amp; Gas: Upstream</span>
       <span class="tag">Oil &amp; Gas: Midstream</span>
       <span class="tag">Oil &amp; Gas: Downstream</span>
@@ -127,9 +144,9 @@
     <div class="cta-band">
       <h2>Ready to sharpen your pitch?</h2>
       <p>Apply to the GEM program. No cost. Just a conversation about how your company will benefit the energy industry.</p>
-      <div style="display:flex;gap:12px;justify-content:center;flex-wrap:wrap;">
+      <div class="cta-actions">
         <a class="btn btn-primary btn-lg btn-arrow" href="apply.html">Start your application</a>
-        <a class="btn btn-outline btn-lg" href="mentor.html">Become a mentor</a>
+        <a class="btn btn-outline-light btn-lg" href="mentor.html">Become a mentor</a>
       </div>
     </div>
   </div>
@@ -139,8 +156,8 @@
   <div class="container">
     <div class="footer-grid">
       <div class="footer-col">
-        <a class="brand" href="index.html"><span class="brand-mark">G</span><span class="brand-name">Global Energy Mentors</span></a>
-        <p style="margin-top:14px;color:var(--text-soft);font-size:.92rem;max-width:300px;">A volunteer-led non-profit preparing early-stage energy startups for Angel and seed-round funding.</p>
+        <img class="footer-brand-logo" src="images/gem-logo.png" alt="Global Energy Mentors">
+        <p class="footer-tagline">A volunteer-led non-profit preparing early-stage energy startups for Angel and seed-round funding.</p>
       </div>
       <div class="footer-col">
         <h5>Program</h5>
@@ -162,9 +179,9 @@
       <div class="footer-col">
         <h5>Contact</h5>
         <ul>
-          <li style="color:var(--text-muted);font-size:.92rem;">University of St. Thomas</li>
-          <li style="color:var(--text-muted);font-size:.92rem;">Physics &amp; Engineering Dept.</li>
-          <li style="color:var(--text-muted);font-size:.92rem;">Houston, TX 77006</li>
+          <li class="muted" style="font-size:.92rem;">University of St. Thomas</li>
+          <li class="muted" style="font-size:.92rem;">Physics &amp; Engineering Dept.</li>
+          <li class="muted" style="font-size:.92rem;">Houston, TX 77006</li>
           <li style="margin-top:8px;"><a href="https://www.linkedin.com/company/global-energy-mentors-gem/about/" target="_blank" rel="noopener">LinkedIn ↗</a></li>
         </ul>
       </div>
